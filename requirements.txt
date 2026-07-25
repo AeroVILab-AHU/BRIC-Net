@@ -1,0 +1,8 @@
+dominate==2.7.0
+numpy>=1.21.2,<2.0.0
+opencv-python>=4.5.5.64
+opencv-contrib-python>=4.5.5.64
+Pillow==10.4.0
+scipy>=1.7.3
+matplotlib>=3.5.0
+#pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
