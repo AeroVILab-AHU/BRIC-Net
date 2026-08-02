@@ -23,6 +23,7 @@ pip install -r requirements.txt
 
 Download the pretrained model parameters from the following link: 
 - BaiduNetdisk: (https://pan.baidu.com/s/1p2NnmuIJVcXXV32GkWDdyg?pwd=1111) (Access code: 1111)
+- Google Drive: (https://drive.google.com/file/d/1a2Qu7ewGikfSGVwYadAVmFKLrpslUBHm/view?usp=sharing)
 
 Download the following files:
 - `AeroDS/best_net_G.pth`
