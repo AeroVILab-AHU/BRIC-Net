@@ -88,3 +88,7 @@ The Entropy-S, BRISQUE, and PIQE metrics are computed using built-in MATLAB func
 
 ### Citation
 Please cite the following paper if you think this project is useful for your work. Thanks.
+
+## License
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses. See the [Apache 2.0 license](THIRD-PARTY-APACHE-2.0.txt) for components distributed under those terms.
