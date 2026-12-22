@@ -1,5 +1,7 @@
 # BRIC-Net
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Boundary-Reliable Illumination-Color Interaction for Remote Sensing Image Deshadowing
 
 # Project README
